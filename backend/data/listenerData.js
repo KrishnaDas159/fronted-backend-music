@@ -1,6 +1,6 @@
 // backend/data/listenerData.js
 export const listeners = {
-    "6883ae4fb5d392a3be788107": {
+    "1": {
       id: "1",
       name: "Alex Chen",
       walletAddress: "0x1234...5678",
@@ -21,7 +21,7 @@ export const listeners = {
   };
   
   export const nftData = {
-    "6883ae4fb5d392a3be788107": [
+    "1": [
       {
         id: "1",
         title: "Liquid Dreams",
