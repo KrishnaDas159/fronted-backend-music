@@ -19,15 +19,15 @@ export default function Vaults() {
     <div className="min-h-screen emerald-bg">
       <div className="container mx-auto px-6 py-8">
         <div className="flex items-center justify-between mb-8">
-          <Link 
-            to="/dashboard" 
+          <Link
+            to="/dashboard"
             className="flex items-center space-x-2 text-emerald-700 hover:text-golden-glow hover:bg-golden-glow/10 rounded-xl p-3 glow-golden transition-all duration-300"
           >
             <ArrowLeft className="w-5 h-5" />
             <span>Back to Dashboard</span>
           </Link>
           
-          <Button 
+          <Button
             onClick={connectWallet}
             className={`glow-golden ${walletConnected ? 'bg-emerald-600' : ''}`}
           >
@@ -47,19 +47,19 @@ export default function Vaults() {
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
           <TabsList className="grid w-full grid-cols-3 glass-panel">
-            <TabsTrigger 
+            <TabsTrigger
               value="my-tokens"
               className="data-[state=active]:glow-golden transition-all duration-500"
             >
               My Tokens
             </TabsTrigger>
-            <TabsTrigger 
+            <TabsTrigger
               value="revenue-vaults"
               className="data-[state=active]:glow-golden transition-all duration-500"
             >
               Revenue Vaults
             </TabsTrigger>
-            <TabsTrigger 
+            <TabsTrigger
               value="claimable"
               className="data-[state=active]:glow-golden transition-all duration-500"
             >
@@ -83,3 +83,7 @@ export default function Vaults() {
     </div>
   );
 }
+
+
+
+

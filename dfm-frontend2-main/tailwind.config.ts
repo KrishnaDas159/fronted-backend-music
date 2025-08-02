@@ -36,6 +36,12 @@ export default {
 					DEFAULT: 'hsl(var(--destructive))',
 					foreground: 'hsl(var(--destructive-foreground))'
 				},
+				boxShadow: {
+					'glow-sm': '0 0 5px rgba(255, 255, 255, 0.3)',
+					'glow-md': '0 0 10px rgba(255, 255, 255, 0.5)',
+					'glow-lg': '0 0 20px rgba(255, 255, 255, 0.8)',
+					'glow-golden': '0 0 12px rgba(255, 215, 0, 0.6)',
+				  },
 				muted: {
 					DEFAULT: 'hsl(var(--muted))',
 					foreground: 'hsl(var(--muted-foreground))'

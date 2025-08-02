@@ -11,6 +11,8 @@ All colors MUST be HSL.
     /* Emerald-teal gradient theme with mental wellness focus */
     --background: 158 25% 85%;
     --foreground: 158 40% 20%;
+    --glow-intensity: 0.75;
+    --base-font-size: 16px;
 
     --card: 158 30% 90%;
     --card-foreground: 158 40% 20%;
@@ -126,6 +128,7 @@ All colors MUST be HSL.
 @layer base {
   * {
     @apply border-border;
+    font-size: var(--base-font-size);
   }
 
   body {
@@ -136,14 +139,16 @@ All colors MUST be HSL.
 @layer utilities {
   /* Serene golden glow animations for mental wellness */
   .glow-golden {
-    box-shadow: 0 0 20px hsla(var(--golden-glow) / 0.3);
+    box-shadow: 0 0 calc(24px * var(--glow-intensity)) hsla(var(--golden-glow) / 0.3);
     transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   }
   
+  
   .glow-golden:hover {
-    box-shadow: 0 0 30px hsla(var(--golden-glow) / 0.5);
+    box-shadow: 0 0 calc(40px * var(--glow-intensity)) hsla(var(--golden-glow) / 0.5);
     transform: translateY(-1px);
   }
+  
   
   .liquid-glow {
     position: relative;
